@@ -1,0 +1,18 @@
+# Środowisko Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.idea/
+.pytest_cache/
+
+# Pliki konfiguracyjne zawierające sekrety
+.env
+.env.*
+!.envs/.env.example
+!.envs/.env.dev
+
+# Raporty i Logi (generowane artefakty)
+reports/
+allure-report/

@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "api-framework-v3-corrected"
+version = "1.0.0"
+description = "Poprawiony framework testów API z naprawionymi błędami"
+authors = ["Framework Team"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pytest = ">=7.4.0"
+httpx = {extras = ["http2"], version = ">=0.25.0"}
+pydantic = ">=2.5.0"
+pydantic-settings = ">=2.1.0"
+allure-pytest = ">=2.13.0"
+pytest-html = ">=4.1.0"
+faker = ">=22.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

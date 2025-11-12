@@ -1,0 +1,10 @@
+# Requirements dla API Testing Framework V3.3
+# Instalacja: pip install -r requirements.txt
+
+pytest>=7.4.0
+httpx[http2]>=0.25.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+allure-pytest>=2.13.0
+pytest-html>=4.1.0
+faker>=22.0.0
